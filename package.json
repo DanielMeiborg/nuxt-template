@@ -18,5 +18,9 @@
   },
   "dependencies": {
     "@nuxt/image": "^1.0.0-rc.1"
+  },
+  "resolutions": {
+    "tar": "^8.0.2",
+    "sharp": "^0.35.5"
   }
 }
